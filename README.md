@@ -2,7 +2,6 @@
 
 - My name is Mehar Khurana, and I'm currently an MSR student at Carnegie Mellon University.
 - I'm interested in 3D/4D Reconstruction and Representation Learning.
-- Would love to collaborate on some cool projects!
 
 <!--
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=meharkhurana03&theme=radical&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
